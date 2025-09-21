@@ -13,3 +13,4 @@ legal_triplets.csv
 .DS_Store
 /wandb/
 *.http
+legal_texts/
