@@ -1,0 +1,15 @@
+.venv/
+venv/
+env/
+.env
+pycache/
+*.pyc
+*.pyo
+*.pyd
+/models/finetuned-legal-roberta/
+legal_triplets.csv
+.idea/
+.vscode/
+.DS_Store
+/wandb/
+*.http

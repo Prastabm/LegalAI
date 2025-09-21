@@ -1,0 +1,17 @@
+tqdm~=4.67.1
+pathlib~=1.0.1
+qdrant-client~=1.15.1
+sentence-transformers~=5.1.0
+fastapi~=0.116.1
+pymupdf
+tqdm
+pika~=1.3.2
+flask~=3.1.2
+google-generativeai
+
+protobuf~=5.29.5
+eventlet~=0.40.3
+Flask-SocketIO~=5.5.1
+python-dotenv~=1.1.1
+python-socketio~=5.13.0
+pandas~=2.3.2
